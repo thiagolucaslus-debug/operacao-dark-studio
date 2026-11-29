@@ -2,19 +2,19 @@
   "ok": true,
   "online_workers": 1,
   "studio_url": "",
-  "tts_url": "https://ref-dpi-deposit-tel.trycloudflare.com",
+  "tts_url": "https://outsourcing-gloves-encourage-downloads.trycloudflare.com",
   "gpu_name": "Tesla T4",
   "tier": "pro",
   "workers": [
     {
       "worker_id": "w_historiano17",
       "studio_url": "",
-      "tts_url": "https://ref-dpi-deposit-tel.trycloudflare.com",
+      "tts_url": "https://outsourcing-gloves-encourage-downloads.trycloudflare.com",
       "gpu_name": "Tesla T4",
       "tier": "pro",
       "studio_enabled": false,
-      "last_heartbeat": 1795964492
+      "last_heartbeat": 1795964519
     }
   ],
-  "updated_at": 1795964499
+  "updated_at": 1795964521
 }
