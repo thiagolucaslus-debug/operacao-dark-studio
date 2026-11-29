@@ -1,10 +1,20 @@
 {
   "ok": true,
-  "online_workers": 0,
+  "online_workers": 1,
   "studio_url": "",
-  "tts_url": "",
-  "gpu_name": "",
-  "tier": "",
-  "workers": [],
-  "updated_at": 1795971839
+  "tts_url": "https://jul-sunset-mounts-bye.trycloudflare.com",
+  "gpu_name": "Tesla T4",
+  "tier": "free",
+  "workers": [
+    {
+      "worker_id": "w_thiagoulucas121",
+      "studio_url": "",
+      "tts_url": "https://jul-sunset-mounts-bye.trycloudflare.com",
+      "gpu_name": "Tesla T4",
+      "tier": "free",
+      "studio_enabled": false,
+      "last_heartbeat": 1795972462
+    }
+  ],
+  "updated_at": 1795972466
 }
