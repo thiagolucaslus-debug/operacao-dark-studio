@@ -2,19 +2,19 @@
   "ok": true,
   "online_workers": 1,
   "studio_url": "",
-  "tts_url": "https://engaged-search-float-exhibit.trycloudflare.com",
+  "tts_url": "https://carrier-cafe-dust-bbs.trycloudflare.com",
   "gpu_name": "Tesla T4",
   "tier": "pro",
   "workers": [
     {
       "worker_id": "w_thiagoulucas123",
       "studio_url": "",
-      "tts_url": "https://engaged-search-float-exhibit.trycloudflare.com",
+      "tts_url": "https://carrier-cafe-dust-bbs.trycloudflare.com",
       "gpu_name": "Tesla T4",
       "tier": "pro",
       "studio_enabled": false,
-      "last_heartbeat": 1796056690
+      "last_heartbeat": 1796056718
     }
   ],
-  "updated_at": 1796056696
+  "updated_at": 1796056720
 }
