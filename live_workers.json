@@ -1,10 +1,20 @@
 {
   "ok": true,
-  "online_workers": 0,
+  "online_workers": 1,
   "studio_url": "",
-  "tts_url": "",
-  "gpu_name": "",
-  "tier": "",
-  "workers": [],
-  "updated_at": 1796159368
+  "tts_url": "https://typically-needed-paintball-twice.trycloudflare.com",
+  "gpu_name": "Tesla T4",
+  "tier": "pro",
+  "workers": [
+    {
+      "worker_id": "w_historiano17",
+      "studio_url": "",
+      "tts_url": "https://typically-needed-paintball-twice.trycloudflare.com",
+      "gpu_name": "Tesla T4",
+      "tier": "pro",
+      "studio_enabled": false,
+      "last_heartbeat": 1796159408
+    }
+  ],
+  "updated_at": 1796159410
 }
