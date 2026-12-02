@@ -1,10 +1,20 @@
 {
   "ok": true,
-  "online_workers": 0,
+  "online_workers": 1,
   "studio_url": "",
-  "tts_url": "",
-  "gpu_name": "",
-  "tier": "",
-  "workers": [],
-  "updated_at": 1796203138
+  "tts_url": "https://communications-pan-discusses-placing.trycloudflare.com",
+  "gpu_name": "Tesla T4",
+  "tier": "free",
+  "workers": [
+    {
+      "worker_id": "w_thiagoulucas121",
+      "studio_url": "",
+      "tts_url": "https://communications-pan-discusses-placing.trycloudflare.com",
+      "gpu_name": "Tesla T4",
+      "tier": "free",
+      "studio_enabled": false,
+      "last_heartbeat": 1796203632
+    }
+  ],
+  "updated_at": 1796203634
 }
