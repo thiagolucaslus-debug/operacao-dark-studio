@@ -1,20 +1,20 @@
 {
   "ok": true,
   "online_workers": 1,
-  "studio_url": "https://mlb-thumb-compound-unique.trycloudflare.com",
-  "tts_url": "https://elite-tiffany-dose-spatial.trycloudflare.com",
+  "studio_url": "https://geographical-principle-ware-reaching.trycloudflare.com",
+  "tts_url": "https://eau-domestic-juan-tutorial.trycloudflare.com",
   "gpu_name": "Tesla T4",
   "tier": "pro",
   "workers": [
     {
       "worker_id": "w_colab_002",
-      "studio_url": "https://mlb-thumb-compound-unique.trycloudflare.com",
-      "tts_url": "https://elite-tiffany-dose-spatial.trycloudflare.com",
+      "studio_url": "https://geographical-principle-ware-reaching.trycloudflare.com",
+      "tts_url": "https://eau-domestic-juan-tutorial.trycloudflare.com",
       "gpu_name": "Tesla T4",
       "tier": "pro",
       "studio_enabled": true,
-      "last_heartbeat": 1796334757
+      "last_heartbeat": 1796334882
     }
   ],
-  "updated_at": 1796334759
+  "updated_at": 1796334884
 }
