@@ -1,10 +1,20 @@
 {
   "ok": true,
-  "online_workers": 0,
-  "studio_url": "",
-  "tts_url": "",
-  "gpu_name": "",
-  "tier": "",
-  "workers": [],
-  "updated_at": 1796334125
+  "online_workers": 1,
+  "studio_url": "https://mlb-thumb-compound-unique.trycloudflare.com",
+  "tts_url": "https://elite-tiffany-dose-spatial.trycloudflare.com",
+  "gpu_name": "Tesla T4",
+  "tier": "pro",
+  "workers": [
+    {
+      "worker_id": "w_colab_002",
+      "studio_url": "https://mlb-thumb-compound-unique.trycloudflare.com",
+      "tts_url": "https://elite-tiffany-dose-spatial.trycloudflare.com",
+      "gpu_name": "Tesla T4",
+      "tier": "pro",
+      "studio_enabled": true,
+      "last_heartbeat": 1796334322
+    }
+  ],
+  "updated_at": 1796334325
 }
