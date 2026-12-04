@@ -1,20 +1,20 @@
 {
   "ok": true,
   "online_workers": 1,
-  "studio_url": "https://removing-too-das-encouraging.trycloudflare.com",
-  "tts_url": "https://trout-realtors-partly-verified.trycloudflare.com",
-  "gpu_name": "NVIDIA L4",
+  "studio_url": "https://margin-flights-returned-mhz.trycloudflare.com",
+  "tts_url": "https://removed-each-succeed-carlos.trycloudflare.com",
+  "gpu_name": "Tesla T4",
   "tier": "pro",
   "workers": [
     {
       "worker_id": "w_historiano17",
-      "studio_url": "https://removing-too-das-encouraging.trycloudflare.com",
-      "tts_url": "https://trout-realtors-partly-verified.trycloudflare.com",
-      "gpu_name": "NVIDIA L4",
+      "studio_url": "https://margin-flights-returned-mhz.trycloudflare.com",
+      "tts_url": "https://removed-each-succeed-carlos.trycloudflare.com",
+      "gpu_name": "Tesla T4",
       "tier": "pro",
       "studio_enabled": true,
-      "last_heartbeat": 1796396065
+      "last_heartbeat": 1796396069
     }
   ],
-  "updated_at": 1796396068
+  "updated_at": 1796396071
 }
