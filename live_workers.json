@@ -1,10 +1,20 @@
 {
   "ok": true,
-  "online_workers": 0,
-  "studio_url": "",
-  "tts_url": "",
-  "gpu_name": "",
-  "tier": "",
-  "workers": [],
-  "updated_at": 1796516798
+  "online_workers": 1,
+  "studio_url": "https://transaction-engage-color-tissue.trycloudflare.com",
+  "tts_url": "https://become-contracting-habitat-hobby.trycloudflare.com",
+  "gpu_name": "Tesla T4",
+  "tier": "free",
+  "workers": [
+    {
+      "worker_id": "w_thiagoulucas121",
+      "studio_url": "https://transaction-engage-color-tissue.trycloudflare.com",
+      "tts_url": "https://become-contracting-habitat-hobby.trycloudflare.com",
+      "gpu_name": "Tesla T4",
+      "tier": "free",
+      "studio_enabled": true,
+      "last_heartbeat": 1796516890
+    }
+  ],
+  "updated_at": 1796516894
 }
