@@ -1,20 +1,10 @@
 {
   "ok": true,
-  "online_workers": 1,
-  "studio_url": "https://finishing-clouds-rainbow-searched.trycloudflare.com",
-  "tts_url": "https://pool-bid-guns-install.trycloudflare.com",
-  "gpu_name": "Tesla T4",
-  "tier": "pro",
-  "workers": [
-    {
-      "worker_id": "w_colab_002",
-      "studio_url": "https://finishing-clouds-rainbow-searched.trycloudflare.com",
-      "tts_url": "https://pool-bid-guns-install.trycloudflare.com",
-      "gpu_name": "Tesla T4",
-      "tier": "pro",
-      "studio_enabled": true,
-      "last_heartbeat": 1796787894
-    }
-  ],
-  "updated_at": 1796787895
+  "online_workers": 0,
+  "studio_url": "",
+  "tts_url": "",
+  "gpu_name": "",
+  "tier": "",
+  "workers": [],
+  "updated_at": 1796831391
 }
